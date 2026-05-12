@@ -1,9 +1,5 @@
 ## [Unreleased]
 
-### Changes
-
-- Graduate `elasticstack_kibana_dashboard` from experimental to the standard provider resource surface. It no longer requires `TF_ELASTICSTACK_INCLUDE_EXPERIMENTAL=true` to be used.
-
 ### Breaking changes
 
 Removed top-level `enabled` from `elasticstack_fleet_integration_policy`. In practice this field was unusable, causing state consistency issues unless it was `true`. Kibana doesn't support enabling/disabling an integration policy directly.
@@ -51,6 +47,7 @@ resource "elasticstack_kibana_security_detection_rule" "test" {
 
 ### Changes
 
+- Graduate `elasticstack_kibana_dashboard` from experimental to the standard provider resource surface. It no longer requires `TF_ELASTICSTACK_INCLUDE_EXPERIMENTAL=true` to be used. ([#2902](https://github.com/elastic/terraform-provider-elasticstack/pull/2902))
 - Remove top-level `enabled` field from `elasticstack_fleet_integration_policy`. ([#2773](https://github.com/elastic/terraform-provider-elasticstack/pull/2773))
 - Adds sort nested block to elasticstack_elasticsearch_index resource with deprecation of sort_field/sort_order and seamless migration ([#2851](https://github.com/elastic/terraform-provider-elasticstack/pull/2851))
 - Fix crash when role_descriptors is not set in elasticstack_elasticsearch_security_api_key ([#2855](https://github.com/elastic/terraform-provider-elasticstack/pull/2855))
