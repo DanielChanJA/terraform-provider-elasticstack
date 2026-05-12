@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+### Changes
+
+- Graduate `elasticstack_kibana_dashboard` from experimental to the standard provider resource surface. It no longer requires `TF_ELASTICSTACK_INCLUDE_EXPERIMENTAL=true` to be used.
+
 ### Breaking changes
 
 Removed top-level `enabled` from `elasticstack_fleet_integration_policy`. In practice this field was unusable, causing state consistency issues unless it was `true`. Kibana doesn't support enabling/disabling an integration policy directly.
